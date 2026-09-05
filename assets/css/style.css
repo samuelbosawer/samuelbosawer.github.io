@@ -6400,7 +6400,6 @@ textarea {
   border: 1px solid var(--color-border);
   transition: all 0.4s ease-out 0s;
   color: var(--color-body);
-  width: 100%;
 }
 input:focus, input:active,
 button:focus,

@@ -1,826 +1,555 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>Samuel Bosawer </title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Samuel Bosawer | IT Consultant & Web Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Samuel Bosawer, IT Consultant dan Web Developer di Jayapura, Papua. Web development, coding training, literasi komputer, dan dokumentasi foto/video.">
     <meta property="og:locale" content="id_ID" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Samuel Bosawer - Website Profile" />
-    <meta property="og:description" content="Samuel Bosawer" />
+    <meta property="og:title" content="Samuel Bosawer | IT Consultant & Web Developer" />
+    <meta property="og:description" content="Web Developer, Coding Trainer, dan Computer Literacy Tutor di Papua." />
     <meta property="og:url" content="https://samuelbosawer.github.io/" />
     <meta property="og:site_name" content="Samuel Bosawer" />
-    <meta property="og:image" content="https://samuelbosawer.hub.io/images/fav.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta property="og:image" content="https://samuelbosawer.github.io/assets/images/fav.png" />
     <!-- Favicon -->
-    <link rel="shortcut icon" type="image/x-icon" href="assets/images/fav.png">
-    <!-- CSS 
+    <link rel="icon" type="image/png" href="assets/images/fav.png">
+    <link rel="shortcut icon" type="image/png" href="assets/images/fav.png">
+    <!-- CSS
     ============================================ -->
     <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/vendor/slick.css">
     <link rel="stylesheet" href="assets/css/vendor/slick-theme.css">
     <link rel="stylesheet" href="assets/css/vendor/aos.css">
     <link rel="stylesheet" href="assets/css/plugins/feature.css">
-    <!-- Style css -->
-    <link rel="stylesheet" href="assets/css/style.css">
-    <style>
-        .slide .content .inner .title span {
-            color: #007bff;
-        }
-
-        .nav-link:hover,
-        .nav-text {
-            color: #007bff !important;
-        }
-    </style>
+    <!-- Style css (base reset / grid only, visual design lives in custom-theme.css) -->
+    <link rel="stylesheet" href="assets/css/style.css?v=2">
+    <link rel="stylesheet" href="assets/css/custom-theme.css?v=8">
 </head>
 
-<body class="template-color-1 spybody" data-spy="scroll" data-target=".navbar-example2" data-offset="70">
+<body class="spybody" data-spy="scroll" data-target=".site-nav-links" data-offset="90">
 
-    <!-- Start Header -->
-    <header class="rn-header haeder-default black-logo-version header--fixed header--sticky shadow container">
-        <div class="header-wrapper rn-popup-mobile-menu m--0 row align-items-center mt-3 ">
-            <!-- Start Header Left -->
-            <!-- End Header Left -->
-            <!-- Start Header Center -->
-            <div class="col-lg-12 col-12 ">
-                <div class="header-left">
-                    <nav id="sideNav" class="mainmenu-nav navbar-example2 d-none d-xl-block onepagenav">
-                        <!-- Start Mainmanu Nav -->
-                        <ul class="primary-menu nav nav-pills">
-                            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                            <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
-                            <li class="nav-item"><a class="nav-link" href="#articles">My Articles</a></li>
-                            <!-- <li class="nav-item"><a class="nav-link" href="#whatido">What I Do</a></li> -->
-                            <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
-                            <li class="nav-item"><a class="nav-link" href="#contacts">Contact</a></li>
-                        </ul>
-                        <!-- End Mainmanu Nav -->
-                    </nav>
-                    <!-- Start Header Right  -->
-                    <div class="header-right">
+    <!-- ============ Header / Nav ============ -->
+    <header class="site-header" id="siteHeader">
+        <div class="site-header-inner">
+            <a href="#home" class="site-logo">Samuel Bosawer</a>
 
-                        <div class="hamberger-menu d-block d-xl-none">
-                            <i id="menuBtn" class="feather-menu humberger-menu"></i>
-                        </div>
-                        <div class="close-menu d-block">
-                            <span class="closeTrigger">
-                                <i data-feather="x"></i>
-                            </span>
-                        </div>
-                    </div>
-                    <!-- End Header Right  -->
+            <nav class="site-nav d-none d-lg-flex">
+                <ul class="site-nav-links onepagenav">
+                    <li><a href="#home" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a></li>
+                    <li><a href="#about" data-i18n-id="Tentang" data-i18n-en="About">Tentang</a></li>
+                    <li><a href="#services" data-i18n-id="Layanan" data-i18n-en="Services">Layanan</a></li>
+                    <li><a href="#building" data-i18n-id="Membangun" data-i18n-en="Building">Membangun</a></li>
+                    <li><a href="#projects" data-i18n-id="Proyek" data-i18n-en="Projects">Proyek</a></li>
+                    <li><a href="#experience" data-i18n-id="Pengalaman" data-i18n-en="Experience">Pengalaman</a></li>
+                    <li><a href="#contact" data-i18n-id="Kontak" data-i18n-en="Contact">Kontak</a></li>
+                </ul>
+            </nav>
 
-                </div>
+            <div class="lang-switch d-none d-lg-flex">
+                <button class="lang-btn" data-lang="id" aria-label="Bahasa Indonesia">ID</button>
+                <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
             </div>
-            <!-- End Header Center -->
+
+            <a href="#contact" class="btn-cta d-none d-lg-inline-flex" data-i18n-id="Mari Bicara" data-i18n-en="Let's Talk">Mari Bicara</a>
+
+            <button class="mobile-toggle d-lg-none" id="menuBtn" aria-label="Open menu">
+                <i data-feather="menu"></i>
+            </button>
         </div>
     </header>
-    <!-- End Header Area -->
-    <!-- Start Popup Mobile Menu  -->
-    <div class="popup-mobile-menu">
-        <div class="inner">
-            <div class="menu-top">
-                <div class="menu-header">
-                    <a class="logo" href="index.html">
-                        <img src="assets/images/fav.png" alt="Personal Portfolio">
-                    </a>
-                    <div class="close-button">
-                        <button class="close-menu-activation close"><i data-feather="x"></i></button>
-                    </div>
-                </div>
-                <p class="discription">Halo, perkenalkan saya Samuel Bosawer.
-                    Saya seorang Freelancer Web Developer, Trainer Coding, dan Tutor Literasi Komputer. Selain itu, saya
-                    juga memiliki minat di bidang fotografi dan videografi.</p>
-            </div>
-            <div class="content">
-                <ul class="primary-menu nav nav-pills onepagenav">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#articles">My Articles</a></li>
-                    <!-- <li class="nav-item"><a class="nav-link" href="#whatido">What I Do</a></li> -->
-                    <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contacts">Contact</a></li>
-                </ul>
-                <!-- social sharea area -->
-                <div class="social-share-style-1 mt--40">
-                    <span class="title">find with me</span>
-                    <ul class="social-share d-flex liststyle">
 
-
-                        <li class="facebook">
-                            <a target="_blank" href="https://github.com/samuelbosawer"><svg
-                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" class="feather feather-github">
-                                    <path
-                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
-                                    </path>
-                                </svg>
-                            </a>
-                        </li>
-
-                        <li class="facebook"><a target="_blank" href="https://www.facebook.com/zam.bosawer/"><svg
-                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" class="feather feather-facebook">
-                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-                                </svg></a>
-                        </li>
-                        <li class="instagram"><a target="_blank" href="https://www.instagram.com/s.bosawer/"><svg
-                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" class="feather feather-instagram">
-                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                                </svg></a>
-                        </li>
-
-                        <li class="linkedin"><a target="_blank"
-                                href="https://www.linkedin.com/in/samuel-bosawer-8a278b239/"><svg
-                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" class="feather feather-linkedin">
-                                    <path
-                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
-                                    </path>
-                                    <rect x="2" y="9" width="4" height="12"></rect>
-                                    <circle cx="4" cy="4" r="2"></circle>
-                                </svg></a>
-                        </li>
-                    </ul>
-                </div>
-                <!-- end -->
-            </div>
+    <!-- ============ Mobile Menu ============ -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-top">
+            <a href="#home" class="site-logo">Samuel Bosawer</a>
+            <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+                <i data-feather="x"></i>
+            </button>
+        </div>
+        <ul class="mobile-menu-links">
+            <li><a href="#home" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a></li>
+            <li><a href="#about" data-i18n-id="Tentang" data-i18n-en="About">Tentang</a></li>
+            <li><a href="#services" data-i18n-id="Layanan" data-i18n-en="Services">Layanan</a></li>
+            <li><a href="#building" data-i18n-id="Membangun" data-i18n-en="Building">Membangun</a></li>
+            <li><a href="#projects" data-i18n-id="Proyek" data-i18n-en="Projects">Proyek</a></li>
+            <li><a href="#experience" data-i18n-id="Pengalaman" data-i18n-en="Experience">Pengalaman</a></li>
+            <li><a href="#contact" data-i18n-id="Kontak" data-i18n-en="Contact">Kontak</a></li>
+        </ul>
+        <div class="lang-switch">
+            <button class="lang-btn" data-lang="id" aria-label="Bahasa Indonesia">ID</button>
+            <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
+        </div>
+        <div class="mobile-menu-social">
+            <a target="_blank" rel="noopener" href="https://github.com/samuelbosawer"><i data-feather="github"></i></a>
+            <a target="_blank" rel="noopener" href="https://www.facebook.com/zam.bosawer/"><i data-feather="facebook"></i></a>
+            <a target="_blank" rel="noopener" href="https://www.instagram.com/s.bosawer/"><i data-feather="instagram"></i></a>
+            <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/samuel-bosawer-8a278b239/"><i data-feather="linkedin"></i></a>
         </div>
     </div>
-    <!-- End Popup Mobile Menu  -->
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
 
-
-
-
-    <main class="main-page-wrapper">
-
-        <!-- Start Slider Area -->
-        <div id="home" class="rn-slider-area">
-            <div class="slide slider-style-1">
-                <div class="container">
-                    <div class="row row--30 align-items-center">
-                        <div class="order-2 order-lg-1 col-lg-7 mt_md--50 mt_sm--50 mt_lg--30">
-                            <div class="content">
-                                <div class="inner">
-                                    <!-- <span class="subtitle"></span> -->
-                                    <h1 class="title">Hai Saya 👋🏽 <br><span> Samuel Bosawer</span><br>
-                                        <span class="header-caption" id="page-top">
-                                            <!-- type headline start-->
-                                            <span class="cd-headline clip is-full-width">
-                                                <span> </span>
-                                                <!-- ROTATING TEXT -->
-                                                <span class="cd-words-wrapper">
-                                                    <b class="is-visible">Web Developer</b>
-                                                    <b class="is-hidden"> Coding Trainer</b>
-                                                    <b class="is-hidden"> Tutor Computer Literacy</b>
-                                                    <!-- <b class="is-hidden">Photographer </b> -->
-                                                    <!-- <b class="is-hidden"> Videographer </b> -->
-                                                </span>
-                                            </span>
-                                            <!-- type headline end -->
-                                        </span>
-                                    </h1>
-
-                                    <div>
-                                        <p class="description">Halo, perkenalkan saya Samuel Bosawer.
-                                            Saya seorang Freelancer Web Developer, Trainer Coding, dan Tutor Literasi
-                                            Komputer. Selain itu, saya juga memiliki minat di bidang fotografi dan
-                                            videografi.</p>
-                                    </div>
-                                </div>
-                                <div class="row">
-                                    <div class="col-lg-12 col-xl-12 col-md-12 col-sm-12 col-12">
-                                        <div class="social-share-inner-left">
-                                            <span class="title">find with me</span>
-                                            <ul class="social-share d-flex liststyle">
-                                                <li class="github"><a target="_blank"
-                                                        href="https://www.github.com/samuelbosawer"><i
-                                                            data-feather="github"></i></a>
-                                                </li>
-
-                                                <li class="facebook"><a target="_blank"
-                                                        href="https://www.facebook.com/zam.bosawer/"><i
-                                                            data-feather="facebook"></i></a>
-                                                </li>
-                                                <li class="instagram"><a target="_blank"
-                                                        href="https://www.instagram.com/s.bosawer/"><i
-                                                            data-feather="instagram"></i></a>
-                                                </li>
-                                                <li class="linkedin"><a target="_blank"
-                                                        href="https://www.linkedin.com/in/samuel-bosawer-8a278b239"><i
-                                                            data-feather="linkedin"></i></a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-
-                                </div>
-                            </div>
+    <main>
+        <!-- ============ Hero ============ -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12 col-lg-7 order-2 order-lg-1">
+                        <p class="eyebrow" data-aos="fade-up" data-i18n-id="Konsultan IT &middot; Web Developer" data-i18n-en="IT Consultant &middot; Web Developer">Konsultan IT &middot; Web Developer</p>
+                        <h1 class="hero-name" data-aos="fade-up" data-aos-delay="80">Samuel Bosawer</h1>
+                        <p class="hero-role" data-aos="fade-up" data-aos-delay="120" data-i18n-id="Web Developer &middot; Trainer Coding &middot; Tutor Literasi Komputer" data-i18n-en="Web Developer &middot; Coding Trainer &middot; Computer Literacy Tutor">Web Developer &middot; Trainer Coding &middot; Tutor Literasi Komputer</p>
+                        <div class="hero-actions" data-aos="fade-up" data-aos-delay="160">
+                            <a href="#contact" class="btn-primary" data-i18n-id="Mari Bicara" data-i18n-en="Let's Talk">Mari Bicara</a>
+                            <a href="#projects" class="btn-outline" data-i18n-id="Lihat Proyek" data-i18n-en="View Projects">Lihat Proyek</a>
                         </div>
-
-                        <div class="order-1 order-lg-2 col-lg-5">
-                            <div class="thumbnail">
-                                <div class="inner">
-                                    <img src="assets/images/slider/banner-01.png" alt="Personal Portfolio Images">
-                                </div>
-                            </div>
+                    </div>
+                    <div class="col-12 col-lg-5 order-1 order-lg-2">
+                        <div class="hero-photo-frame" data-aos="fade-up">
+                            <img src="assets/images/profile.png" alt="Samuel Bosawer">
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-        <!-- End Slider Area -->
+        </section>
 
-
-
-
-
-
-
-        <!-- Start Portfolio Area -->
-        <div class="rn-portfolio-area rn-section-gap section-separator" id="portfolio">
+        <!-- ============ About ============ -->
+        <section id="about" class="section">
             <div class="container">
                 <div class="row">
-                    <div class="col-lg-12">
-                        <div class="section-title text-center">
-                            <!-- <span class="subtitle">Visit my portfolio and keep your feedback</span> -->
-                            <h2 class="title">My Portfolio</h2>
-                        </div>
+                    <div class="col-12 col-lg-4">
+                        <p class="section-label" data-aos="fade-up" data-i18n-id="Tentang" data-i18n-en="About">Tentang</p>
+                        <h2 class="section-heading" data-aos="fade-up" data-i18n-id="Sedikit tentang saya" data-i18n-en="A little about me">Sedikit tentang saya</h2>
                     </div>
-                </div>
-
-                <div class="row row--25 mt--10 mt_md--10 mt_sm--10">
-
-
-                      <!-- Start Single Portfolio -->
-                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
-                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
-                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="">
-                            <div class="inner">
-                                <div class="thumbnail">
-                                    <a href="https://gsjalogos.org" target="_blank">
-                                        <img src="assets/images/portfolio/gsjalogos.png"
-                                            alt="Personal Portfolio Images">
-                                    </a>
-                                </div>
-                                <div class="content">
-                                    <div class="category-info">
-                                        <div class="category-list">
-                                            <a href="https://gsjalogos.org"
-                                                target="_blank">gsjalogos.org</a>
-                                        </div>
-                                    </div>
-                                    <h4 class="title"><a href="https://gsjalogos.org" target="_blank">GSJA Logos Kotaraja</a> </h4>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="col-12 col-lg-7 offset-lg-1">
+                        <p class="about-text" data-aos="fade-up"
+                            data-i18n-id="Halo, perkenalkan saya Samuel Bosawer. Saya seorang IT Consultant dan Web Developer yang berdomisili di Jayapura, Papua, dengan pengalaman kurang lebih 4 tahun di bidang teknologi informasi."
+                            data-i18n-en="Hi, I'm Samuel Bosawer. I'm an IT Consultant and Web Developer based in Jayapura, Papua, with around 4 years of experience in information technology.">
+                            Halo, perkenalkan saya Samuel Bosawer. Saya seorang IT Consultant dan Web
+                            Developer yang berdomisili di Jayapura, Papua, dengan pengalaman kurang lebih
+                            4 tahun di bidang teknologi informasi.
+                        </p>
+                        <p class="about-text" data-aos="fade-up" data-aos-delay="60"
+                            data-i18n-id="Selain mengembangkan website dan sistem informasi, saya juga aktif sebagai Coding Trainer dan Tutor Literasi Komputer, membantu individu maupun organisasi dalam memahami dan memanfaatkan teknologi secara efektif."
+                            data-i18n-en="Besides developing websites and information systems, I'm also active as a Coding Trainer and Computer Literacy Tutor, helping individuals and organizations understand and use technology effectively.">
+                            Selain mengembangkan website dan sistem informasi, saya juga aktif sebagai
+                            Coding Trainer dan Tutor Literasi Komputer, membantu individu maupun organisasi
+                            dalam memahami dan memanfaatkan teknologi secara efektif.
+                        </p>
+                        <p class="about-text" data-aos="fade-up" data-aos-delay="120"
+                            data-i18n-id="Saat ini, saya juga sedang fokus memperdalam bidang Artificial Intelligence (AI) Engineering, khususnya dalam penerapan teknologi AI ke dalam sistem dan aplikasi untuk menciptakan solusi yang lebih cerdas, efisien, dan relevan dengan kebutuhan pengguna."
+                            data-i18n-en="Currently, I'm also focused on deepening my skills in Artificial Intelligence (AI) Engineering, particularly in applying AI technology to systems and applications to create solutions that are smarter, more efficient, and more relevant to user needs.">
+                            Saat ini, saya juga sedang fokus memperdalam bidang Artificial Intelligence (AI)
+                            Engineering, khususnya dalam penerapan teknologi AI ke dalam sistem dan aplikasi
+                            untuk menciptakan solusi yang lebih cerdas, efisien, dan relevan dengan kebutuhan
+                            pengguna.
+                        </p>
+                        <p class="about-text" data-aos="fade-up" data-aos-delay="180"
+                            data-i18n-id="Saya memiliki ketertarikan untuk terus belajar, mengembangkan teknologi, serta membagikan pengetahuan melalui berbagai proyek dan kegiatan pelatihan di bidang IT."
+                            data-i18n-en="I have a strong interest in continuous learning, developing technology, and sharing knowledge through various projects and training activities in IT.">
+                            Saya memiliki ketertarikan untuk terus belajar, mengembangkan teknologi, serta
+                            membagikan pengetahuan melalui berbagai proyek dan kegiatan pelatihan di bidang IT.
+                        </p>
                     </div>
-                    <!-- End Single Portfolio -->
-
-                    <!-- Start Single Portfolio -->
-                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
-                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
-                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="">
-                            <div class="inner">
-                                <div class="thumbnail">
-                                    <a href="https://angeltourstravel.com" target="_blank">
-                                        <img src="assets/images/portfolio/angel-tour-travels.png"
-                                            alt="Personal Portfolio Images">
-                                    </a>
-                                </div>
-                                <div class="content">
-                                    <div class="category-info">
-                                        <div class="category-list">
-                                            <a href="https://angeltourstravel.com"
-                                                target="_blank">angeltourstravel.com</a>
-                                        </div>
-                                    </div>
-                                    <h4 class="title"><a href="https://angeltourstravel.com" target="_blank">Angel Tour
-                                            & Travels </a> </h4>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- End Single Portfolio -->
-
-
-
-                    <!-- Start Single Portfolio -->
-                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
-                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
-                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="">
-                            <div class="inner">
-                                <div class="thumbnail">
-                                    <a href="https://dlhk.jayapurakota.go.id" target="_blank">
-                                        <img src="assets/images/portfolio/dlhk.png" alt="Personal Portfolio Images">
-                                    </a>
-                                </div>
-                                <div class="content">
-                                    <div class="category-info">
-                                        <div class="category-list">
-                                            <a href="https://dlhk.jayapurakota.go.id"
-                                                target="_blank">dlhk.jayapurakota.go.id</a>
-                                        </div>
-                                    </div>
-                                    <h4 class="title"><a href="https://dlhk.jayapurakota.go.id" target="_blank">DLHK
-                                            Kota Jayapura </a> </h4>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- End Single Portfolio -->
-
-                    <!-- Start Single Portfolio -->
-                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
-                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
-                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="">
-                            <div class="inner">
-                                <div class="thumbnail">
-                                    <a href="https://basecampcemara.com" target="_blank">
-                                        <img src="assets/images/portfolio/basecampcemara.png"
-                                            alt="Personal Portfolio Images">
-                                    </a>
-                                </div>
-                                <div class="content">
-                                    <div class="category-info">
-                                        <div class="category-list">
-                                            <a href="https://basecampcemara.com" target="_blank">basecampcemara.com</a>
-                                        </div>
-                                    </div>
-                                    <h4 class="title"><a href="https://basecampcemara.com" target="_blank">Basecamp
-                                            Cemara </a> </h4>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- End Single Portfolio -->
-
-                    <!-- Start Single Portfolio -->
-                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
-                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
-                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="">
-                            <div class="inner">
-                                <div class="thumbnail">
-                                    <a href="https://highlandroastery.com" target="_blank">
-                                        <img src="assets/images/portfolio/highlandroastery.png"
-                                            alt="Personal Portfolio Images">
-                                    </a>
-                                </div>
-                                <div class="content">
-                                    <div class="category-info">
-                                        <div class="category-list">
-                                            <a href="https://highlandroastery.com"
-                                                target="_blank">highlandroastery.com</a>
-                                        </div>
-                                    </div>
-                                    <h4 class="title"><a href="https://highlandroastery.com" target="_blank">Highland
-                                            Roastery </a> </h4>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- End Single Portfolio -->
-
-
-                    <!-- Start Single Portfolio -->
-                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
-                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
-                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="">
-                            <div class="inner">
-                                <div class="thumbnail">
-                                    <a href="https://www.instagram.com/s.bos_production/" target="_blank">
-                                        <img src="assets/images/portfolio/sbos_production.png"
-                                            alt="Personal Portfolio Images">
-                                    </a>
-                                </div>
-                                <div class="content">
-                                    <div class="category-info">
-                                        <div class="category-list">
-                                            <a href="https://www.instagram.com/s.bos_production/" target="_blank">S.Bos
-                                                Production</a>
-                                        </div>
-                                    </div>
-                                    <h4 class="title"><a href="https://www.instagram.com/s.bos_production/"
-                                            target="_blank">Jasa Foto & Video </a> </h4>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- End Single Portfolio -->
-
-
-
-
-
-
-
-
                 </div>
             </div>
-        </div>
+        </section>
 
-
-
-
-        <!-- Start Portfolio Area -->
-        <div class="rn-portfolio-area rn-section-gap section-separator" id="articles">
+        <!-- ============ Services ============ -->
+        <section id="services" class="section section-alt">
             <div class="container">
                 <div class="row">
-                    <div class="col-lg-12">
-                        <div class="section-title text-center">
-                            <!-- <span class="subtitle">Visit my portfolio and keep your feedback</span> -->
-                            <h2 class="title">My Articles</h2>
-                        </div>
+                    <div class="col-12">
+                        <p class="section-label" data-aos="fade-up" data-i18n-id="Layanan" data-i18n-en="Services">Layanan</p>
+                        <h2 class="section-heading" data-aos="fade-up" data-i18n-id="Apa yang saya kerjakan" data-i18n-en="What I do">Apa yang saya kerjakan</h2>
                     </div>
                 </div>
 
-                <div class="row row--25 mt--10 mt_md--10 mt_sm--10">
-
-                    <!-- Start Single Portfolio -->
-                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
-                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
-                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="">
-                            <div class="inner">
-                                <div class="thumbnail">
-                                    <a href="https://sagufoundation.org/2025/07/02/digital-skills-for-a-brighter-future-basic-computer-training-at-smp-yppgi-sentani"
-                                        target="_blank">
-                                        <img src="assets/images/articles/1.jpg" alt="Personal Portfolio Images">
-                                    </a>
-                                </div>
-                                <div class="content">
-                                    <!-- <div class="category-info">
-                                        <div class="category-list">
-                                            <a href="https://sagufoundation.org/2025/07/02/digital-skills-for-a-brighter-future-basic-computer-training-at-smp-yppgi-sentani"
-                                                target="_blank">Digital Skills for a Brighter Future: Basic Computer Training at SMP YPPGI Sentani</a>
-                                        </div>
-                                    </div> -->
-                                    <h4 class="title text-center"><a
-                                            href="https://sagufoundation.org/2025/07/02/digital-skills-for-a-brighter-future-basic-computer-training-at-smp-yppgi-sentani"
-                                            target="_blank">Digital Skills for a Brighter Future: Basic Computer
-                                            Training at SMP YPPGI Sentani</a> </h4>
-                                </div>
-                            </div>
-                        </div>
+                <div class="service-grid">
+                    <div class="service-card" data-aos="fade-up">
+                        <span class="service-index">01</span>
+                        <h3 class="service-name">Web Development</h3>
+                        <p class="service-desc"
+                            data-i18n-id="Membangun website profile, company profile, dan sistem informasi untuk bisnis, organisasi, dan instansi pemerintah."
+                            data-i18n-en="Building profile websites, company profiles, and information systems for businesses, organizations, and government agencies.">Membangun website profile, company profile, dan sistem
+                            informasi untuk bisnis, organisasi, dan instansi pemerintah.</p>
                     </div>
-                    <!-- End Single Portfolio -->
-
-
-                    <!-- Start Single Portfolio -->
-                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
-                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
-                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="">
-                            <div class="inner">
-                                <div class="thumbnail">
-                                    <a href="https://sagufoundation.org/2024/10/03/the-influence-of-computer-literacy-in-the-learning-process"
-                                        target="_blank">
-                                        <img src="assets/images/articles/2.jpg" alt="Personal Portfolio Images">
-                                    </a>
-                                </div>
-                                <div class="content">
-                                    <!-- <div class="category-info">
-                                        <div class="category-list">
-                                            <a href="https://sagufoundation.org/2024/10/03/the-influence-of-computer-literacy-in-the-learning-process"
-                                                target="_blank">Digital Skills for a Brighter Future: Basic Computer Training at SMP YPPGI Sentani</a>
-                                        </div>
-                                    </div> -->
-                                    <h4 class="title text-center"><a
-                                            href="https://sagufoundation.org/2024/10/03/the-influence-of-computer-literacy-in-the-learning-process"
-                                            target="_blank">The Influence of Computer Literacy in the Learning
-                                            Process</a> </h4>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+                        <span class="service-index">02</span>
+                        <h3 class="service-name">Coding Training</h3>
+                        <p class="service-desc"
+                            data-i18n-id="Mengajar dasar-dasar coding sebagai Trainer di SaCode, komunitas teknologi informasi dan sekolah coding di Papua."
+                            data-i18n-en="Teaching coding fundamentals as a Trainer at SaCode, an information technology community and coding school in Papua.">Mengajar dasar-dasar coding sebagai Trainer di SaCode,
+                            komunitas teknologi informasi dan sekolah coding di Papua.</p>
                     </div>
-                    <!-- End Single Portfolio -->
-                    <!-- Start Single Portfolio -->
-                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
-                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
-                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="">
-                            <div class="inner">
-                                <div class="thumbnail">
-                                    <a href="https://sagufoundation.org/2024/04/18/pentingnya-bahasa-inggris-dalam-belajar-coding"
-                                        target="_blank">
-                                        <img src="assets/images/articles/3.jpg" alt="Personal Portfolio Images">
-                                    </a>
-                                </div>
-                                <div class="content">
-                                    <!-- <div class="category-info">
-                                        <div class="category-list">
-                                            <a href="https://sagufoundation.org/2024/04/18/pentingnya-bahasa-inggris-dalam-belajar-coding"
-                                                target="_blank">Digital Skills for a Brighter Future: Basic Computer Training at SMP YPPGI Sentani</a>
-                                        </div>
-                                    </div> -->
-                                    <h4 class="title text-center"><a
-                                            href="https://sagufoundation.org/2024/04/18/pentingnya-bahasa-inggris-dalam-belajar-coding"
-                                            target="_blank">Pentingnya Bahasa Inggris Dalam Belajar Coding</a> </h4>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+                        <span class="service-index">03</span>
+                        <h3 class="service-name">Computer Literacy Training</h3>
+                        <p class="service-desc"
+                            data-i18n-id="Melatih literasi komputer dasar bersama SAGU Foundation untuk pelajar dan masyarakat di Kota Jayapura."
+                            data-i18n-en="Training basic computer literacy with SAGU Foundation for students and communities in Jayapura City.">Melatih literasi komputer dasar bersama SAGU Foundation
+                            untuk pelajar dan masyarakat di Kota Jayapura.</p>
                     </div>
-                    <!-- End Single Portfolio -->
-
-
-
-
-
-
                 </div>
             </div>
-        </div>
+        </section>
 
-
-
-        <!-- End portfolio Area -->
-        <!-- Start Resume Area -->
-        <div class="rn-resume-area rn-section-gap section-separator" id="resume">
+        <!-- ============ Building ============ -->
+        <section id="building" class="section section-alt">
             <div class="container">
                 <div class="row">
-                    <div class="col-lg-12">
-                        <div class="section-title text-center">
-                            <!-- <span class="subtitle">7+ Years of Experience</span> -->
-                            <h2 class="title">My Resume</h2>
-                        </div>
+                    <div class="col-12">
+                        <p class="section-label" data-aos="fade-up" data-i18n-id="Membangun" data-i18n-en="Building">Membangun</p>
+                        <h2 class="section-heading" data-aos="fade-up" data-i18n-id="Sesuatu yang sedang saya bangun" data-i18n-en="Something I'm currently building">Sesuatu yang sedang saya bangun</h2>
                     </div>
                 </div>
-                <div class="row mt--45">
-                    <div class="col-lg-12">
-                        <ul class="rn-nav-list nav nav-tabs" id="myTabs" role="tablist">
-                            <li class="nav-item">
-                                <a class="nav-link active" style="color:white;" id="education-tab" data-bs-toggle="tab"
-                                    href="#education" role="tab" aria-controls="education"
-                                    aria-selected="true">Education</a>
+
+                <div class="project-grid project-grid-narrow">
+                    <a class="project-card" href="https://projectbos.web.id" target="_blank" rel="noopener" data-aos="fade-up">
+                        <div class="project-media">
+                            <img src="assets/images/bulding/sboslab.webp" alt="SBOS LAB">
+                        </div>
+                        <span class="project-tag" data-i18n-id="Produk Web" data-i18n-en="Web Product">Produk Web</span>
+                        <h3 class="project-title">SBOS LAB</h3>
+                        <span class="project-domain">projectbos.web.id</span>
+                        <span class="project-link"><span data-i18n-id="Kunjungi" data-i18n-en="Visit">Kunjungi</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://www.instagram.com/s.bos_production/" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="60">
+                        <div class="project-media">
+                            <img src="assets/images/bulding/sbos_prod.jpg" alt="SBOS Production">
+                        </div>
+                        <span class="project-tag" data-i18n-id="Studio Kreatif" data-i18n-en="Creative Studio">Studio Kreatif</span>
+                        <h3 class="project-title">SBOS PRODUCTION</h3>
+                        <span class="project-domain">instagram.com/s.bos_production</span>
+                        <span class="project-link"><span data-i18n-id="Kunjungi" data-i18n-en="Visit">Kunjungi</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ Projects ============ -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-lg-4">
+                        <p class="section-label" data-aos="fade-up" data-i18n-id="Proyek" data-i18n-en="Projects">Proyek</p>
+                        <h2 class="section-heading" data-aos="fade-up" data-i18n-id="Karya pilihan" data-i18n-en="Selected work">Karya pilihan</h2>
+                    </div>
+                </div>
+
+                <div class="project-grid">
+                    <a class="project-card" href="https://gsjalogos.org" target="_blank" rel="noopener" data-aos="fade-up">
+                        <div class="project-media">
+                            <img src="assets/images/portfolio/gsjalogos.png" alt="GSJA Logos Kotaraja">
+                        </div>
+                        <span class="project-tag" data-i18n-id="Website Organisasi" data-i18n-en="Organization Website">Website Organisasi</span>
+                        <h3 class="project-title">GSJA Logos Kotaraja</h3>
+                        <span class="project-domain">gsjalogos.org</span>
+                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://angeltourstravel.com" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="60">
+                        <div class="project-media">
+                            <img src="assets/images/portfolio/angel-tour-travels.png" alt="Angel Tour & Travels">
+                        </div>
+                        <span class="project-tag" data-i18n-id="Agen Travel &amp; Wisata" data-i18n-en="Travel &amp; Tour Agency">Agen Travel &amp; Wisata</span>
+                        <h3 class="project-title">Angel Tour &amp; Travels</h3>
+                        <span class="project-domain">angeltourstravel.com</span>
+                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://dlhk.jayapurakota.go.id" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="120">
+                        <div class="project-media">
+                            <img src="assets/images/portfolio/dlhk.png" alt="DLHK Kota Jayapura">
+                        </div>
+                        <span class="project-tag" data-i18n-id="Instansi Pemerintah" data-i18n-en="Government Agency">Instansi Pemerintah</span>
+                        <h3 class="project-title">DLHK Kota Jayapura</h3>
+                        <span class="project-domain">dlhk.jayapurakota.go.id</span>
+                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://basecampcemara.com" target="_blank" rel="noopener" data-aos="fade-up">
+                        <div class="project-media">
+                            <img src="assets/images/portfolio/basecampcemara.png" alt="Basecamp Cemara">
+                        </div>
+                        <span class="project-tag" data-i18n-id="UMKM &amp; Komunitas" data-i18n-en="UMKM &amp; Community">UMKM &amp; Komunitas</span>
+                        <h3 class="project-title">Basecamp Cemara</h3>
+                        <span class="project-domain">basecampcemara.com</span>
+                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://highlandroastery.com" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="60">
+                        <div class="project-media">
+                            <img src="assets/images/portfolio/highlandroastery.png" alt="Highland Roastery">
+                        </div>
+                        <span class="project-tag" data-i18n-id="Roastery Kopi" data-i18n-en="Coffee Roastery">Roastery Kopi</span>
+                        <h3 class="project-title">Highland Roastery</h3>
+                        <span class="project-domain">highlandroastery.com</span>
+                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+                </div>
+
+                <p class="section-footnote" data-aos="fade-up">
+                    <span data-i18n-id="Saya juga aktif menulis, baca tulisan saya di bagian" data-i18n-en="I'm also active in writing, check out my writing in the">Saya juga aktif menulis, baca tulisan saya di bagian</span>
+                    <a href="#articles" data-i18n-id="Tulisan" data-i18n-en="Articles">Tulisan</a>.</p>
+            </div>
+        </section>
+
+        <!-- ============ Articles ============ -->
+        <section id="articles" class="section section-alt">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <p class="section-label" data-aos="fade-up" data-i18n-id="Tulisan" data-i18n-en="Articles">Tulisan</p>
+                        <h2 class="section-heading" data-aos="fade-up" data-i18n-id="Tulisan" data-i18n-en="Writing">Tulisan</h2>
+                    </div>
+                </div>
+
+                <div class="project-grid">
+                    <a class="project-card" href="https://sagufoundation.org/blog-show.html?slug=strengthening-digital-skills-for-learning-and-work-a-community-development-program-for-fategomi-youth-in-jayapura"
+                        target="_blank" rel="noopener" data-aos="fade-up">
+                        <div class="project-media">
+                            <img src="assets/images/articles/4.jpg" alt="">
+                        </div>
+                        <span class="project-tag">SAGU Foundation</span>
+                        <h3 class="project-title">Strengthening Digital Skills for Learning and Work: A Community
+                            Development Program for Fategomi Youth in Jayapura</h3>
+                        <span class="project-link"><span data-i18n-id="Baca Tulisan" data-i18n-en="Read Article">Baca Tulisan</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://sagufoundation.org/blog-show.html?slug=digital-skills-for-a-brighter-future-basic-computer-training-at-smp-yppgi-sentani"
+                        target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="60">
+                        <div class="project-media">
+                            <img src="assets/images/articles/1.jpg" alt="">
+                        </div>
+                        <span class="project-tag">SAGU Foundation</span>
+                        <h3 class="project-title">Digital Skills for a Brighter Future: Basic Computer Training at
+                            SMP YPPGI Sentani</h3>
+                        <span class="project-link"><span data-i18n-id="Baca Tulisan" data-i18n-en="Read Article">Baca Tulisan</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://sagufoundation.org/blog-show.html?slug=the-influence-of-computer-literacy-in-the-learning-process"
+                        target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="120">
+                        <div class="project-media">
+                            <img src="assets/images/articles/2.jpg" alt="">
+                        </div>
+                        <span class="project-tag">SAGU Foundation</span>
+                        <h3 class="project-title">The Influence of Computer Literacy in the Learning Process</h3>
+                        <span class="project-link"><span data-i18n-id="Baca Tulisan" data-i18n-en="Read Article">Baca Tulisan</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://sagufoundation.org/blog-show.html?slug=pentingnya-bahasa-inggris-dalam-belajar-coding"
+                        target="_blank" rel="noopener" data-aos="fade-up">
+                        <div class="project-media">
+                            <img src="assets/images/articles/3.jpg" alt="">
+                        </div>
+                        <span class="project-tag">SAGU Foundation</span>
+                        <h3 class="project-title">Pentingnya Bahasa Inggris Dalam Belajar Coding</h3>
+                        <span class="project-link"><span data-i18n-id="Baca Tulisan" data-i18n-en="Read Article">Baca Tulisan</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ Experience ============ -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-lg-4">
+                        <p class="section-label" data-aos="fade-up" data-i18n-id="Pengalaman" data-i18n-en="Experience">Pengalaman</p>
+                        <h2 class="section-heading" data-aos="fade-up" data-i18n-id="Perjalanan saya" data-i18n-en="My journey">Perjalanan saya</h2>
+                    </div>
+                    <div class="col-12 col-lg-7 offset-lg-1">
+
+                        <h3 class="experience-group-title" data-aos="fade-up" data-i18n-id="Pengalaman Profesional" data-i18n-en="Professional Experience">Pengalaman Profesional</h3>
+                        <ul class="experience-list">
+                            <li class="experience-item" data-aos="fade-up">
+                                <span class="experience-period" data-i18n-id="2023 &ndash; Sekarang" data-i18n-en="2023 &ndash; Present">2023 &ndash; Sekarang</span>
+                                <div class="experience-body">
+                                    <h4 class="experience-role"
+                                        data-i18n-id="Web Developer &amp; Trainer Komputer Literasi"
+                                        data-i18n-en=" Web Developer &amp; Computer Literacy Trainer">Web Developer &amp; Trainer Komputer
+                                        Literasi</h4>
+                                    <a class="experience-org" href="https://sagufoundation.org" target="_blank"
+                                        rel="noopener">SAGU Foundation &middot; sagufoundation.org</a>
+                                    <p class="experience-desc"
+                                        data-i18n-id="SAGU Foundation merupakan lembaga pemberdayaan sumber daya manusia yang terletak di Kota Jayapura, Papua."
+                                        data-i18n-en="SAGU Foundation is a human resource development organization based in Jayapura City, Papua.">SAGU Foundation merupakan lembaga pemberdayaan sumber
+                                        daya manusia yang terletak di Kota Jayapura, Papua.</p>
+                                </div>
                             </li>
-
-
-                            <li class="nav-item">
-                                <a class="nav-link" id="job-tab" style="color:white;" data-bs-toggle="tab" href="#job"
-                                    role="tab" aria-controls="job" aria-selected="false">Job Experience</a>
+                            <li class="experience-item" data-aos="fade-up" data-aos-delay="60">
+                                <span class="experience-period" data-i18n-id="2021 &ndash; Sekarang" data-i18n-en="2021 &ndash; Present">2021 &ndash; Sekarang</span>
+                                <div class="experience-body">
+                                    <h4 class="experience-role" data-i18n-id="Part Time Web Developer" data-i18n-en="Part Time Web Developer">Part Time Web Developer</h4>
+                                    <a class="experience-org" href="https://nokensoft.com" target="_blank"
+                                        rel="noopener">PT Noken Inovasi Teknologi Informasi &middot; nokensoft.com</a>
+                                </div>
+                            </li>
+                            <li class="experience-item" data-aos="fade-up" data-aos-delay="120">
+                                <span class="experience-period" data-i18n-id="2021 &ndash; Sekarang" data-i18n-en="2021 &ndash; Present">2021 &ndash; Sekarang</span>
+                                <div class="experience-body">
+                                    <h4 class="experience-role" data-i18n-id="Part Time Videografer &amp; Fotografer" data-i18n-en="Part Time Videographer &amp; Photographer">Part Time Videografer &amp; Fotografer</h4>
+                                    <a class="experience-org" href="https://wonefilm.com" target="_blank"
+                                        rel="noopener">WoneFilm &middot; wonefilm.com</a>
+                                </div>
+                            </li>
+                            <li class="experience-item" data-aos="fade-up" data-aos-delay="180">
+                                <span class="experience-period" data-i18n-id="2021 &ndash; 2025" data-i18n-en="2021 &ndash; 2025">2021 &ndash; 2025</span>
+                                <div class="experience-body">
+                                    <h4 class="experience-role" data-i18n-id="Trainer Coding &amp; Contributor" data-i18n-en="Coding Trainer &amp; Contributor">Trainer Coding &amp; Contributor</h4>
+                                    <a class="experience-org" href="https://sacode.web.id" target="_blank"
+                                        rel="noopener">SaCode &middot; sacode.web.id</a>
+                                    <p class="experience-desc"
+                                        data-i18n-id="SaCode merupakan Komunitas Teknologi Informasi dan Sekolah Coding di Papua."
+                                        data-i18n-en="SaCode is an Information Technology community and coding school in Papua.">SaCode merupakan Komunitas Teknologi Informasi dan
+                                        Sekolah Coding di Papua.</p>
+                                </div>
                             </li>
                         </ul>
 
-                        <!-- Start Tab Content Wrapper  -->
-                        <div class="rn-nav-content tab-content" id="myTabContents">
-                            <!-- Start Single Tab  -->
-                            <div class="tab-pane show active fade single-tab-area" id="education" role="tabpanel"
-                                aria-labelledby="education-tab">
-                                <div class="personal-experience-inner mt--40">
-                                    <div class="row">
-                                        <!-- Start Skill List Area  -->
-                                        <div class="col-lg-12 col-md-12 col-12">
-                                            <div class="content">
-                                                <!-- <span class="subtitle">2007 - 2010</span> -->
-                                                <h4 class="maintitle">Education History</h4>
-                                                <div class="experience-list">
-
-                                                    <!-- Start Single List  -->
-                                                    <div class="resume-single-list">
-                                                        <div class="inner">
-                                                            <div class="heading">
-                                                                <div class="title">
-                                                                    <img width="100" src="assets/images/ustj.png"
-                                                                        alt="">
-                                                                    <h4>Teknik Informatika </h4>
-                                                                    <span>Universitas Sains & Teknologi Jayapura</span>
-                                                                </div>
-                                                                <div class="date-of-time">
-                                                                    <span>2016 - 2021</span>
-                                                                </div>
-                                                            </div>
-                                                            <p class="description"> Berkuliah di Universitas Sains &
-                                                                Teknologi Jayapura pada jurusan Teknik Informatika tahun
-                                                                2016 dan lulus pada tahun 2021</p>
-                                                        </div>
-                                                    </div>
-                                                    <!-- End Single List  -->
-
-                                                    <!-- Start Single List  -->
-                                                    <div class="resume-single-list">
-                                                        <div class="inner">
-                                                            <div class="heading">
-                                                                <div class="title">
-                                                                    <img width="100" src="assets/images/smk3.png"
-                                                                        alt="">
-                                                                    <h4>Teknik Komputer dan Jaringan</h4>
-                                                                    <span>SMK Negeri 3 Kotaraja </span>
-                                                                </div>
-                                                                <div class="date-of-time">
-                                                                    <span>2013 - 2016</span>
-                                                                </div>
-                                                            </div>
-                                                            <p class="description"> Bersekolah di SMK Negeri 3 Kotaraja
-                                                                dengan mengambil jurusan Teknik Komputer dan Jaringan
-                                                                (TKJ) </p>
-                                                        </div>
-                                                    </div>
-                                                    <!-- End Single List  -->
-
-
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <!-- End Skill List Area  -->
-
-
-                                    </div>
+                        <h3 class="experience-group-title" data-aos="fade-up" data-i18n-id="Pendidikan" data-i18n-en="Education">Pendidikan</h3>
+                        <ul class="experience-list">
+                            <li class="experience-item" data-aos="fade-up">
+                                <span class="experience-period">2016 &ndash; 2021</span>
+                                <div class="experience-body">
+                                    <h4 class="experience-role" data-i18n-id="Teknik Informatika" data-i18n-en="Informatics Engineering">Teknik Informatika</h4>
+                                    <span class="experience-org">Universitas Sains &amp; Teknologi Jayapura</span>
+                                    <p class="experience-desc"
+                                        data-i18n-id="Berkuliah di Universitas Sains &amp; Teknologi Jayapura pada jurusan Teknik Informatika tahun 2016 dan lulus pada tahun 2021."
+                                        data-i18n-en="Studied Informatics Engineering at Universitas Sains &amp; Teknologi Jayapura from 2016 and graduated in 2021.">Berkuliah di Universitas Sains &amp; Teknologi Jayapura
+                                        pada jurusan Teknik Informatika tahun 2016 dan lulus pada tahun 2021.</p>
                                 </div>
-                            </div>
-                            <!-- End Single Tab  -->
-
-
-
-
-                            <!-- Start Single Tab  -->
-                            <div class="tab-pane fade" id="job" role="tabpanel" aria-labelledby="job-tab">
-                                <div class="personal-experience-inner mt--40">
-                                    <div class="row">
-
-                                        <!-- Start Skill List Area 2nd  -->
-                                        <div class="col-lg-12 col-md-12 col-12 mt_md--60 mt_sm--60">
-                                            <div class="content">
-                                                <!-- <span class="subtitle">2021 - NOW</span> -->
-                                                <h4 class="maintitle">Job Experience</h4>
-                                                <div class="experience-list">
-
-                                                    <!-- Start Single List  -->
-                                                    <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="500"
-                                                        data-aos-once="true" class="resume-single-list">
-                                                        <div class="inner">
-                                                            <div class="heading">
-                                                                <div class="title">
-                                                                    <img width="100"
-                                                                        src="assets/images/logo-web-sf-sacode.png"
-                                                                        alt="">
-                                                                    <h4>Trainer Coding & Contributor di SaCode</h4>
-                                                                    <p><a href="https://sacode.web.id"
-                                                                            class="btn btn-secondary btn-lg"
-                                                                            target="_blank">sacode.web.id</a></p>
-                                                                </div>
-                                                                <div class="date-of-time">
-                                                                    <span>2021 - Sekarang</span>
-                                                                </div>
-                                                            </div>
-                                                            <p class="description">
-                                                                SaCode merupakan Komunitas Teknologi Informasi dan
-                                                                Sekolah Coding di Papua.
-                                                            </p>
-                                                        </div>
-                                                    </div>
-                                                    <!-- End Single List  -->
-
-                                                    <!-- Start Single List  -->
-                                                    <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="500"
-                                                        data-aos-once="true" class="resume-single-list">
-                                                        <div class="inner">
-                                                            <div class="heading">
-                                                                <div class="title">
-                                                                    <img width="100" src="assets/images/sagu.png"
-                                                                        alt="">
-                                                                    <h4>Partime Web Developer & Trainer Komputer
-                                                                        Literasi di SAGU Foundation</h4>
-                                                                    <p><a href="https://sagufoundation.org"
-                                                                            class="btn btn-secondary btn-lg"
-                                                                            target="_blank">sagufoundation.org</a></p>
-                                                                </div>
-                                                                <div class="date-of-time">
-                                                                    <span>2023 - Sekarang</span>
-                                                                </div>
-                                                            </div>
-                                                            <p class="description">
-                                                                SAGU Foundation merupakan lembaga perbedayaan sumber
-                                                                daya manusia yang terletak di Kota Jayapura Papua.
-                                                            </p>
-                                                        </div>
-                                                    </div>
-                                                    <!-- End Single List  -->
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <!-- End Skill List Area  -->
-                                    </div>
+                            </li>
+                            <li class="experience-item" data-aos="fade-up" data-aos-delay="80">
+                                <span class="experience-period">2013 &ndash; 2016</span>
+                                <div class="experience-body">
+                                    <h4 class="experience-role" data-i18n-id="Teknik Komputer dan Jaringan" data-i18n-en="Computer and Network Engineering">Teknik Komputer dan Jaringan</h4>
+                                    <span class="experience-org">SMK Negeri 3 Kotaraja</span>
+                                    <p class="experience-desc"
+                                        data-i18n-id="Bersekolah di SMK Negeri 3 Kotaraja dengan mengambil jurusan Teknik Komputer dan Jaringan (TKJ)."
+                                        data-i18n-en="Attended SMK Negeri 3 Kotaraja, majoring in Computer and Network Engineering (TKJ).">Bersekolah di SMK Negeri 3 Kotaraja dengan mengambil
+                                        jurusan Teknik Komputer dan Jaringan (TKJ).</p>
                                 </div>
-                            </div>
-                            <!-- End Single Tab  -->
-                        </div>
+                            </li>
+                        </ul>
+
                     </div>
                 </div>
             </div>
-        </div>
-        <!-- End Resume Area -->
-        <!-- Start Testimonia Area  -->
+        </section>
 
-
-
-        <!-- Start Contact section -->
-        <div class="rn-contact-area rn-section-gap section-separator" id="contacts">
+        <!-- ============ Contact ============ -->
+        <section id="contact" class="section section-dark">
             <div class="container">
                 <div class="row">
-                    <div class="col-lg-12">
-                        <div class="section-title text-center">
-                            <h2 class="title">Contact</h2>
-                            <!-- <span class="subtitle"></span> -->
+                    <div class="col-12 col-lg-6">
+                        <p class="section-label" data-aos="fade-up" data-i18n-id="Kontak" data-i18n-en="Contact">Kontak</p>
+                        <h2 class="section-heading" data-aos="fade-up" data-i18n-id="Mari bicara" data-i18n-en="Let's talk">Mari bicara</h2>
+                        <p class="contact-intro" data-aos="fade-up"
+                            data-i18n-id="Jangan ragu untuk menghubungi saya jika Anda memerlukan bantuan."
+                            data-i18n-en="Feel free to contact me if you need any help.">Jangan ragu untuk menghubungi saya jika Anda
+                            memerlukan bantuan.</p>
+                        <span class="contact-role" data-aos="fade-up" data-i18n-id="Konsultan IT &middot; Web Developer" data-i18n-en="IT Consultant &middot; Web Developer">Konsultan IT &middot; Web Developer</span>
+                    </div>
+                    <div class="col-12 col-lg-5 offset-lg-1">
+                        <div class="contact-links" data-aos="fade-up">
+                            <a href="tel:082198159714" class="contact-link">
+                                <span class="contact-link-label" data-i18n-id="Telepon" data-i18n-en="Phone">Telepon</span>
+                                <span class="contact-link-value">082198159714</span>
+                            </a>
+                            <a href="mailto:zam.bosawer@gmail.com" class="contact-link">
+                                <span class="contact-link-label">Email</span>
+                                <span class="contact-link-value">zam.bosawer@gmail.com</span>
+                            </a>
+                        </div>
+                        <div class="contact-social" data-aos="fade-up">
+                            <a target="_blank" rel="noopener" href="https://github.com/samuelbosawer" aria-label="GitHub"><i data-feather="github"></i></a>
+                            <a target="_blank" rel="noopener" href="https://www.facebook.com/zam.bosawer/" aria-label="Facebook"><i data-feather="facebook"></i></a>
+                            <a target="_blank" rel="noopener" href="https://www.instagram.com/s.bosawer/" aria-label="Instagram"><i data-feather="instagram"></i></a>
+                            <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/samuel-bosawer-8a278b239/" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
                         </div>
                     </div>
-                </div>
-
-                <div class="row mt--50 mt_md--40 mt_sm--40 mt-contact-sm">
-                    <div class="col-lg-12">
-                        <div class="contact-about-area">
-                            <div class="row">
-                                <div class="col-md-4 my-auto">
-                                    <div class="">
-                                        <img src="assets/images/fav.png" width="" alt="contact-img">
-                                    </div>
-                                </div>
-                                <div class="col-md-8">
-                                    <div class="title-area">
-                                        <h4 class="title">Samuel Bosawer</h4>
-                                        <span>Web Developer | Photographer & Videografer</span>
-                                    </div>
-                                    <div class="description">
-                                        <p>Jangan ragu untuk menghubungi saya jika anda memerlukan bantuan
-                                        </p>
-                                        <span class="phone">Phone: <a href="tel:082198159714">082198159714</a></span>
-                                        <span class="mail">Email: <a
-                                                href="mailto:zam.bosawer@gmail.com">zam.bosawer@gmail.com</a></span>
-                                    </div>
-                                    <div class="social-area">
-                                        <div class="name">FIND WITH ME</div>
-                                        <div class="social-icone">
-                                            <a target="_blank" href="https://github.com/samuelbosawer"><i
-                                                    data-feather="github"></i></a>
-                                            <a target="_blank" href="https://www.facebook.com/zam.bosawer/"><i
-                                                    data-feather="facebook"></i></a>
-                                            <a target="_blank"
-                                                href="https://www.linkedin.com/in/samuel-bosawer-8a278b239/"><i
-                                                    data-feather="linkedin"></i></a>
-                                            <a target="_blank" href="https://www.instagram.com/s.bosawer/"><i
-                                                    data-feather="instagram"></i></a>
-                                        </div>
-                                    </div>
-                                </div>
-
-                            </div>
-
-                        </div>
-                    </div>
-
                 </div>
             </div>
-        </div>
-        <!-- End Contuct section -->
-        <!-- Modal Portfolio Body area Start -->
+        </section>
 
-        <!-- End Modal Portfolio area -->
-
-        <!-- Back to  top Start -->
+        <!-- Back to top -->
         <div class="backto-top">
-            <div>
-                <i data-feather="arrow-up"></i>
-            </div>
+            <i data-feather="arrow-up"></i>
         </div>
-        <!-- Back to top end -->
 
-
-
-
+        <!-- WhatsApp float -->
+        <a class="wa-float" href="https://wa.me/6282198159714" target="_blank" rel="noopener" aria-label="Chat via WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.6 6.32A7.85 7.85 0 0 0 12.05 4C7.65 4 4.08 7.55 4.08 11.93c0 1.4.37 2.76 1.07 3.96L4 20l4.24-1.11a7.9 7.9 0 0 0 3.8.97h.01c4.4 0 7.97-3.55 7.97-7.93a7.85 7.85 0 0 0-2.42-5.61Zm-5.55 12.2h-.01a6.58 6.58 0 0 1-3.36-.92l-.24-.14-2.5.66.67-2.43-.16-.25a6.57 6.57 0 0 1-1.01-3.51c0-3.64 2.97-6.6 6.62-6.6a6.58 6.58 0 0 1 6.61 6.6c0 3.64-2.97 6.59-6.62 6.59Zm3.62-4.94c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.45.1-.13.19-.51.64-.63.78-.11.13-.23.15-.43.05-.2-.1-.83-.31-1.58-.98-.58-.52-.98-1.16-1.09-1.36-.11-.19-.01-.3.09-.4.09-.09.2-.23.3-.35.1-.12.13-.2.2-.33.06-.13.03-.25-.02-.35-.05-.1-.45-1.09-.62-1.49-.16-.39-.33-.34-.45-.34h-.38c-.13 0-.34.05-.52.24-.18.19-.68.66-.68 1.62 0 .95.7 1.87.79 2 .1.13 1.37 2.1 3.33 2.94.46.2.83.32 1.11.41.47.15.89.13 1.23.08.37-.06 1.17-.48 1.34-.94.16-.46.16-.86.11-.94-.05-.09-.18-.14-.38-.24Z"/>
+            </svg>
+        </a>
     </main>
-    <!-- Start Footer Area -->
-    <div class="rn-footer-area rn-section-gap section-separator">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="footer-area text-center">
 
-                        <p class="description mt--30">© 2024. All rights reserved. </p>
-                    </div>
-                </div>
-            </div>
+    <!-- ============ Footer ============ -->
+    <footer class="site-footer">
+        <div class="container site-footer-inner">
+            <span data-i18n-id="&copy; 2026 Samuel Bosawer. Hak cipta dilindungi." data-i18n-en="&copy; 2026 Samuel Bosawer. All rights reserved.">&copy; 2026 Samuel Bosawer. Hak cipta dilindungi.</span>
+            <a href="#home" data-i18n-id="Kembali ke atas" data-i18n-en="Back to top">Kembali ke atas</a>
         </div>
-    </div>
-    <!-- End Footer Area -->
+    </footer>
+
     <!-- JS ============================================ -->
     <script src="assets/js/vendor/jquery.js"></script>
     <script src="assets/js/vendor/modernizer.min.js"></script>
     <script src="assets/js/vendor/feather.min.js"></script>
     <script src="assets/js/vendor/slick.min.js"></script>
     <script src="assets/js/vendor/bootstrap.js"></script>
-    <script src="assets/js/vendor/text-type.js"></script>
     <script src="assets/js/vendor/wow.js"></script>
     <script src="assets/js/vendor/aos.js"></script>
-    <script src="assets/js/vendor/particles.js"></script>
     <script src="assets/js/vendor/jquery-one-page-nav.js"></script>
     <!-- main JS -->
     <script src="assets/js/main.js"></script>
+    <script>
+        (function () {
+            var menuBtn = document.getElementById('menuBtn');
+            var closeBtn = document.getElementById('mobileClose');
+            var overlay = document.getElementById('mobileOverlay');
+            var menu = document.getElementById('mobileMenu');
+            function openMenu() { menu.classList.add('is-open'); overlay.classList.add('is-open'); }
+            function closeMenu() { menu.classList.remove('is-open'); overlay.classList.remove('is-open'); }
+            menuBtn.addEventListener('click', openMenu);
+            closeBtn.addEventListener('click', closeMenu);
+            overlay.addEventListener('click', closeMenu);
+            document.querySelectorAll('.mobile-menu-links a').forEach(function (a) {
+                a.addEventListener('click', closeMenu);
+            });
+        })();
+    </script>
+    <script>
+        (function () {
+            function setLang(lang) {
+                lang = lang === 'en' ? 'en' : 'id';
+                document.documentElement.setAttribute('lang', lang);
+                document.querySelectorAll('[data-i18n-id]').forEach(function (el) {
+                    var text = el.getAttribute(lang === 'en' ? 'data-i18n-en' : 'data-i18n-id');
+                    if (text !== null) { el.textContent = text; }
+                });
+                document.querySelectorAll('.lang-btn').forEach(function (btn) {
+                    btn.classList.toggle('is-active', btn.getAttribute('data-lang') === lang);
+                });
+                try { localStorage.setItem('site-lang', lang); } catch (e) {}
+            }
+
+            var savedLang = 'id';
+            try { savedLang = localStorage.getItem('site-lang') || 'id'; } catch (e) {}
+            setLang(savedLang);
+
+            document.querySelectorAll('.lang-btn').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    setLang(btn.getAttribute('data-lang'));
+                });
+            });
+        })();
+    </script>
 </body>
 
 </html>
