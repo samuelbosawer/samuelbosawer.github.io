@@ -26,7 +26,7 @@
     <link rel="stylesheet" href="assets/css/plugins/feature.css">
     <!-- Style css (base reset / grid only, visual design lives in custom-theme.css) -->
     <link rel="stylesheet" href="assets/css/style.css?v=2">
-    <link rel="stylesheet" href="assets/css/custom-theme.css?v=8">
+    <link rel="stylesheet" href="assets/css/custom-theme.css?v=15">
 </head>
 
 <body class="spybody" data-spy="scroll" data-target=".site-nav-links" data-offset="90">
@@ -96,7 +96,7 @@
         <section id="home" class="hero">
             <div class="container">
                 <div class="row align-items-center">
-                    <div class="col-12 col-lg-7 order-2 order-lg-1">
+                    <div class="col-12 col-lg-5">
                         <p class="eyebrow" data-aos="fade-up" data-i18n-id="Konsultan IT &middot; Web Developer" data-i18n-en="IT Consultant &middot; Web Developer">Konsultan IT &middot; Web Developer</p>
                         <h1 class="hero-name" data-aos="fade-up" data-aos-delay="80">Samuel Bosawer</h1>
                         <p class="hero-role" data-aos="fade-up" data-aos-delay="120" data-i18n-id="Web Developer &middot; Trainer Coding &middot; Tutor Literasi Komputer" data-i18n-en="Web Developer &middot; Coding Trainer &middot; Computer Literacy Tutor">Web Developer &middot; Trainer Coding &middot; Tutor Literasi Komputer</p>
@@ -105,10 +105,18 @@
                             <a href="#projects" class="btn-outline" data-i18n-id="Lihat Proyek" data-i18n-en="View Projects">Lihat Proyek</a>
                         </div>
                     </div>
-                    <div class="col-12 col-lg-5 order-1 order-lg-2">
-                        <div class="hero-photo-frame" data-aos="fade-up">
-                            <img src="assets/images/profile.png" alt="Samuel Bosawer">
+                    <div class="col-12 col-lg-7">
+                        <div class="desk-stage" id="desk3d">
+                            <img src="assets/images/desk3d.webp" width="1320" height="1040" alt="Meja kerja 3D berisi laptop, kamera, buku, kopi, dan kupluk kuning">
                         </div>
+                        <p class="desk-hint" data-i18n-id="Geser untuk memutar meja, klik bendanya untuk menjelajah." data-i18n-en="Drag to turn the desk, click an object to explore.">Geser untuk memutar meja, klik bendanya untuk menjelajah.</p>
+                        <ul class="desk-links">
+                            <li><a href="#projects" data-desk="laptop" data-i18n-id="Laptop: Proyek" data-i18n-en="Laptop: Projects">Laptop: Proyek</a></li>
+                            <li><a href="#building" data-desk="camera" data-i18n-id="Kamera: Studio" data-i18n-en="Camera: Studio">Kamera: Studio</a></li>
+                            <li><a href="#services" data-desk="books" data-i18n-id="Buku: Layanan" data-i18n-en="Books: Services">Buku: Layanan</a></li>
+                            <li><a href="#contact" data-desk="mug" data-i18n-id="Kopi: Kontak" data-i18n-en="Coffee: Contact">Kopi: Kontak</a></li>
+                            <li><a href="#about" data-desk="beanie" data-i18n-id="Kupluk: Tentang" data-i18n-en="Beanie: About">Kupluk: Tentang</a></li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -121,6 +129,9 @@
                     <div class="col-12 col-lg-4">
                         <p class="section-label" data-aos="fade-up" data-i18n-id="Tentang" data-i18n-en="About">Tentang</p>
                         <h2 class="section-heading" data-aos="fade-up" data-i18n-id="Sedikit tentang saya" data-i18n-en="A little about me">Sedikit tentang saya</h2>
+                        <div class="about-photo" data-aos="fade-up">
+                            <img src="assets/images/profile.png" alt="Samuel Bosawer" loading="lazy">
+                        </div>
                     </div>
                     <div class="col-12 col-lg-7 offset-lg-1">
                         <p class="about-text" data-aos="fade-up"
@@ -196,7 +207,7 @@
         </section>
 
         <!-- ============ Building ============ -->
-        <section id="building" class="section section-alt">
+        <section id="building" class="section">
             <div class="container">
                 <div class="row">
                     <div class="col-12">
@@ -230,7 +241,7 @@
         </section>
 
         <!-- ============ Projects ============ -->
-        <section id="projects" class="section">
+        <section id="projects" class="section section-alt">
             <div class="container">
                 <div class="row">
                     <div class="col-12 col-lg-4">
@@ -242,7 +253,7 @@
                 <div class="project-grid">
                     <a class="project-card" href="https://gsjalogos.org" target="_blank" rel="noopener" data-aos="fade-up">
                         <div class="project-media">
-                            <img src="assets/images/portfolio/gsjalogos.png" alt="GSJA Logos Kotaraja">
+                            <img src="assets/images/portfolio/gsjalogos-tablet.webp" alt="GSJA Logos Kotaraja">
                         </div>
                         <span class="project-tag" data-i18n-id="Website Organisasi" data-i18n-en="Organization Website">Website Organisasi</span>
                         <h3 class="project-title">GSJA Logos Kotaraja</h3>
@@ -250,19 +261,9 @@
                         <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
                     </a>
 
-                    <a class="project-card" href="https://angeltourstravel.com" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="60">
+                    <a class="project-card" href="https://dlhk.jayapurakota.go.id" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="60">
                         <div class="project-media">
-                            <img src="assets/images/portfolio/angel-tour-travels.png" alt="Angel Tour & Travels">
-                        </div>
-                        <span class="project-tag" data-i18n-id="Agen Travel &amp; Wisata" data-i18n-en="Travel &amp; Tour Agency">Agen Travel &amp; Wisata</span>
-                        <h3 class="project-title">Angel Tour &amp; Travels</h3>
-                        <span class="project-domain">angeltourstravel.com</span>
-                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
-                    </a>
-
-                    <a class="project-card" href="https://dlhk.jayapurakota.go.id" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="120">
-                        <div class="project-media">
-                            <img src="assets/images/portfolio/dlhk.png" alt="DLHK Kota Jayapura">
+                            <img src="assets/images/portfolio/dlhk-tablet.webp" alt="DLHK Kota Jayapura">
                         </div>
                         <span class="project-tag" data-i18n-id="Instansi Pemerintah" data-i18n-en="Government Agency">Instansi Pemerintah</span>
                         <h3 class="project-title">DLHK Kota Jayapura</h3>
@@ -270,23 +271,73 @@
                         <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
                     </a>
 
-                    <a class="project-card" href="https://basecampcemara.com" target="_blank" rel="noopener" data-aos="fade-up">
+                    <a class="project-card" href="https://highlandroastery.com" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="120">
                         <div class="project-media">
-                            <img src="assets/images/portfolio/basecampcemara.png" alt="Basecamp Cemara">
-                        </div>
-                        <span class="project-tag" data-i18n-id="UMKM &amp; Komunitas" data-i18n-en="UMKM &amp; Community">UMKM &amp; Komunitas</span>
-                        <h3 class="project-title">Basecamp Cemara</h3>
-                        <span class="project-domain">basecampcemara.com</span>
-                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
-                    </a>
-
-                    <a class="project-card" href="https://highlandroastery.com" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="60">
-                        <div class="project-media">
-                            <img src="assets/images/portfolio/highlandroastery.png" alt="Highland Roastery">
+                            <img src="assets/images/portfolio/highlandroastery-tablet.webp" alt="Highland Roastery">
                         </div>
                         <span class="project-tag" data-i18n-id="Roastery Kopi" data-i18n-en="Coffee Roastery">Roastery Kopi</span>
                         <h3 class="project-title">Highland Roastery</h3>
                         <span class="project-domain">highlandroastery.com</span>
+                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://library.sttgidi.ac.id" target="_blank" rel="noopener" data-aos="fade-up">
+                        <div class="project-media">
+                            <img src="assets/images/portfolio/sttgidi-tablet.webp" alt="E-Library STT GIDI Papua" loading="lazy">
+                        </div>
+                        <span class="project-tag" data-i18n-id="Perpustakaan Digital" data-i18n-en="Digital Library">Perpustakaan Digital</span>
+                        <h3 class="project-title">E-Library STT GIDI Papua</h3>
+                        <span class="project-domain">library.sttgidi.ac.id</span>
+                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://sapualam.projectbos.web.id" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="60">
+                        <div class="project-media">
+                            <img src="assets/images/portfolio/sapualam-tablet.webp" alt="Sa Pu Alam" loading="lazy">
+                        </div>
+                        <span class="project-tag" data-i18n-id="Peta Interaktif" data-i18n-en="Interactive Map">Peta Interaktif</span>
+                        <h3 class="project-title">Sa Pu Alam</h3>
+                        <span class="project-domain">sapualam.projectbos.web.id</span>
+                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://maybrat.projectbos.web.id" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="120">
+                        <div class="project-media">
+                            <img src="assets/images/portfolio/maybrat-tablet.webp" alt="Penerjemah Maybrat" loading="lazy">
+                        </div>
+                        <span class="project-tag" data-i18n-id="Penerjemah Bahasa" data-i18n-en="Language Translator">Penerjemah Bahasa</span>
+                        <h3 class="project-title" data-i18n-id="Penerjemah Maybrat" data-i18n-en="Maybrat Translator">Penerjemah Maybrat</h3>
+                        <span class="project-domain">maybrat.projectbos.web.id</span>
+                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://projectbos.web.id" target="_blank" rel="noopener" data-aos="fade-up">
+                        <div class="project-media">
+                            <img src="assets/images/portfolio/projectbos-tablet.webp" alt="SBOS LAB" loading="lazy">
+                        </div>
+                        <span class="project-tag" data-i18n-id="Produk Web" data-i18n-en="Web Product">Produk Web</span>
+                        <h3 class="project-title">SBOS LAB</h3>
+                        <span class="project-domain">projectbos.web.id</span>
+                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://invitation.projectbos.web.id" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="60">
+                        <div class="project-media">
+                            <img src="assets/images/portfolio/invitation-tablet.webp" alt="Invitation Projectbos" loading="lazy">
+                        </div>
+                        <span class="project-tag" data-i18n-id="Undangan Digital" data-i18n-en="Digital Invitation">Undangan Digital</span>
+                        <h3 class="project-title">Invitation Projectbos</h3>
+                        <span class="project-domain">invitation.projectbos.web.id</span>
+                        <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
+                    </a>
+
+                    <a class="project-card" href="https://www.talentapapua.org" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="120">
+                        <div class="project-media">
+                            <img src="assets/images/portfolio/talentapapua-tablet.webp" alt="Yayasan Pengembangan Talenta Papua" loading="lazy">
+                        </div>
+                        <span class="project-tag" data-i18n-id="Website Yayasan" data-i18n-en="Foundation Website">Website Yayasan</span>
+                        <h3 class="project-title">Yayasan Pengembangan Talenta Papua</h3>
+                        <span class="project-domain">talentapapua.org</span>
                         <span class="project-link"><span data-i18n-id="Lihat Proyek" data-i18n-en="View Project">Lihat Proyek</span> <i data-feather="arrow-up-right"></i></span>
                     </a>
                 </div>
@@ -298,7 +349,7 @@
         </section>
 
         <!-- ============ Articles ============ -->
-        <section id="articles" class="section section-alt">
+        <section id="articles" class="section">
             <div class="container">
                 <div class="row">
                     <div class="col-12">
@@ -354,7 +405,7 @@
         </section>
 
         <!-- ============ Experience ============ -->
-        <section id="experience" class="section">
+        <section id="experience" class="section section-alt">
             <div class="container">
                 <div class="row">
                     <div class="col-12 col-lg-4">
@@ -508,6 +559,7 @@
     <script src="assets/js/vendor/jquery-one-page-nav.js"></script>
     <!-- main JS -->
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/desk3d.min.js" defer></script>
     <script>
         (function () {
             var menuBtn = document.getElementById('menuBtn');
