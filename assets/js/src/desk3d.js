@@ -4,7 +4,8 @@
      npx esbuild assets/js/src/desk3d.js --bundle --minify --format=iife --outfile=assets/js/desk3d.min.js */
 import {
   WebGLRenderer, Scene, PerspectiveCamera, Group, Mesh, MeshStandardMaterial, MeshBasicMaterial,
-  ShadowMaterial, PlaneGeometry, CylinderGeometry, SphereGeometry, TorusGeometry, LatheGeometry,
+  ShadowMaterial, PlaneGeometry, CylinderGeometry, TorusGeometry, LatheGeometry,
+  ExtrudeGeometry, ShapeGeometry, Shape, Path,
   DirectionalLight, HemisphereLight, CanvasTexture, SRGBColorSpace, PCFShadowMap,
   PMREMGenerator, Raycaster, Vector2, MathUtils, DoubleSide
 } from 'three';
@@ -52,7 +53,7 @@ function init() {
     desk: mat(0x1b2cc1, 0.55), edge: mat(0x0f1b85, 0.6), alu: mat(0xd5d9e2, 0.35, 0.5),
     dark: mat(0x141b2b, 0.5), black: mat(0x1b1f29, 0.7), glass: mat(0x24367a, 0.08, 0.6),
     orange: mat(0xf76b1c, 0.55), white: mat(0xffffff, 0.6), paper: mat(0xf3eee2, 0.9),
-    yellow: mat(0xf2ae12, 0.95), sky: mat(0x7692ff, 0.6), coffee: mat(0x3a1d0e, 0.25)
+    sky: mat(0x7692ff, 0.6), coffee: mat(0x3a1d0e, 0.25)
   };
   const add = (parent, geo, material, x = 0, y = 0, z = 0) => {
     const m = new Mesh(geo, material);
@@ -139,19 +140,35 @@ function init() {
   add(mug, cyl(0.285, 0.285, 0.02), M.coffee, 0, 0.52, 0);
   add(mug, new TorusGeometry(0.17, 0.045, 14, 32, Math.PI), mugMat, 0.31, 0.33, 0).rotation.z = -Math.PI / 2;
 
-  /* Kupluk kuning */
-  const beanie = item('beanie', -0.95, 1.35, 0.35);
-  const dome = [];
-  for (let i = 0; i <= 14; i++) {
-    const a = (i / 14) * Math.PI / 2;
-    dome.push(new Vector2(0.5 * Math.cos(a), 0.2 + 0.46 * Math.sin(a)));
-  }
-  add(beanie, new LatheGeometry(dome, 56), M.yellow);
-  add(beanie, new SphereGeometry(0.1, 20, 14), M.yellow, 0, 0.67, 0).scale.y = 0.7;
-  for (let i = 0; i < 44; i++) { // rusuk rajutan pada lipatan
-    const a = (i / 44) * Math.PI * 2;
-    add(beanie, cyl(0.041, 0.041, 0.24, 8), M.yellow, Math.cos(a) * 0.52, 0.13, Math.sin(a) * 0.52);
-  }
+  /* Kacamata */
+  const glasses = item('glasses', -1.0, 1.36, 0.3);
+  const lensPath = (Type, w, h, rad) => {
+    const p = new Type(), x = w / 2, y = h / 2;
+    p.moveTo(-x + rad, -y);
+    p.lineTo(x - rad, -y); p.quadraticCurveTo(x, -y, x, -y + rad);
+    p.lineTo(x, y - rad); p.quadraticCurveTo(x, y, x - rad, y);
+    p.lineTo(-x + rad, y); p.quadraticCurveTo(-x, y, -x, y - rad);
+    p.lineTo(-x, -y + rad); p.quadraticCurveTo(-x, -y, -x + rad, -y);
+    return p;
+  };
+  const rim = lensPath(Shape, 0.74, 0.56, 0.2);
+  rim.holes.push(lensPath(Path, 0.62, 0.44, 0.15));
+  const rimGeo = new ExtrudeGeometry(rim, { depth: 0.05, bevelEnabled: true, bevelSize: 0.012, bevelThickness: 0.012, bevelSegments: 3, curveSegments: 16 });
+  const lensGeo = new ShapeGeometry(lensPath(Shape, 0.63, 0.45, 0.15), 16);
+  const lensMat = new MeshStandardMaterial({ color: 0xa9e6cf, roughness: 0.05, metalness: 0.2, transparent: true, opacity: 0.5, side: DoubleSide });
+  [-1, 1].forEach(side => {
+    add(glasses, rimGeo, M.black, side * 0.43, 0.3, 0.4);
+    add(glasses, lensGeo, lensMat, side * 0.43, 0.3, 0.425).castShadow = false;
+    add(glasses, box(0.07, 0.09, 0.1, 0.02), M.black, side * 0.82, 0.42, 0.4);
+    const arm = add(glasses, box(0.045, 0.07, 0.88, 0.02), M.black, side * 0.83, 0.4, -0.03);
+    arm.rotation.x = -0.09;
+    const tip = add(glasses, box(0.05, 0.36, 0.075, 0.022), M.black, side * 0.83, 0.2, -0.5);
+    tip.rotation.x = 0.28;
+  });
+  add(glasses, new TorusGeometry(0.075, 0.024, 12, 24, Math.PI), M.black, 0, 0.36, 0.425);
+  // area klik: bingkainya tipis, jadi sulit dikenai tanpa ini
+  const hit = add(glasses, new RoundedBoxGeometry(1.75, 0.62, 1.05, 1, 0.02), new MeshBasicMaterial({ visible: false }), 0, 0.31, -0.03);
+  hit.castShadow = hit.receiveShadow = false;
 
   /* ---- Interaksi ---- */
   const links = [...document.querySelectorAll('[data-desk]')];
@@ -173,9 +190,11 @@ function init() {
     const r = canvas.getBoundingClientRect();
     ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, 1 - ((e.clientY - r.top) / r.height) * 2);
     ray.setFromCamera(ndc, camera);
-    let o = ray.intersectObject(world, true)[0]?.object;
+    const hits = ray.intersectObject(world, true).map(h => h.object);
+    let o = hits.find(m => m !== hit);
     while (o && !o.userData.name) o = o.parent;
-    return o ? o.userData.name : null;
+    // area klik lebar kacamata hanya berlaku bila tidak ada benda lain di titik itu
+    return o ? o.userData.name : hits.includes(hit) ? 'glasses' : null;
   };
 
   canvas.addEventListener('pointerdown', e => {
@@ -184,6 +203,7 @@ function init() {
     vYaw = 0;
     canvas.setPointerCapture(e.pointerId);
     if (e.pointerType !== 'mouse') setActive(pick(e));
+    drag.name = active || pick(e); // benda tersorot sudah terangkat, jadi jangan dicari ulang saat dilepas
   });
   canvas.addEventListener('pointermove', e => {
     lastInput = performance.now();
@@ -201,12 +221,11 @@ function init() {
     wake();
   });
   canvas.addEventListener('pointerup', e => {
-    const tap = drag && drag.moved <= 6;
+    const tap = drag && drag.moved <= 6, name = drag && drag.name;
     drag = null;
     lastInput = performance.now();
     canvas.style.cursor = 'grab';
     if (!tap) return;
-    const name = pick(e);
     const link = links.find(l => l.dataset.desk === name);
     if (link) link.click();
   });
